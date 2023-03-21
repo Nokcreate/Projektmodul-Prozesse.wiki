@@ -15,4 +15,4 @@
 
 # 🪛 Skills
 
-[Intents und Actions]
+[Intents und Actions]()
