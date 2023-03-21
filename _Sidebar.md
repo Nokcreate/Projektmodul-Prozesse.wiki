@@ -2,7 +2,7 @@
 [Home](https://github.com/Nokcreate/Projektmodul-Prozesse/wiki)
 
 # 🚀 Speculative Design Phase
-[Konzeption zukünftiger KI-Anwendungen]()
+[Konzeption zukünftiger KI-Anwendungen](https://github.com/Nokcreate/Projektmodul-Prozesse/wiki/Speculative-Design-Phase)
 
 # 🚀 Transition Phase
 [Vom spekulativen Konzept zum Produkt]()
