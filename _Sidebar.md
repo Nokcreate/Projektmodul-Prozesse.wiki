@@ -1,6 +1,9 @@
 # 🔍 Home
 [Home](https://github.com/Nokcreate/Projektmodul-Prozesse/wiki)
 
+# 🔍 Dokumentation
+[Dokumentation](https://github.com/Nokcreate/Projektmodul-Prozesse/wiki/Dokumentation)
+
 # 🚀 Speculative Design Phase
 [Konzeption zukünftiger KI-Anwendungen](https://github.com/Nokcreate/Projektmodul-Prozesse/wiki/Speculative-Design-Phase)
 
