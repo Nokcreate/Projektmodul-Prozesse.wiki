@@ -5,7 +5,7 @@
 [Dokumentation](https://github.com/Nokcreate/Projektmodul-Prozesse/wiki/Dokumentation)
 
 # 🔍 Wochenprotokolle
-[Dokumentation](https://github.com/Nokcreate/Projektmodul-Prozesse/wiki/Dokumentation)
+[Wochenprotokolle](https://github.com/Nokcreate/Projektmodul-Prozesse/wiki/Wochenprotokolle)
 
 # 🚀 Speculative Design Phase
 [Konzeption zukünftiger KI-Anwendungen](https://github.com/Nokcreate/Projektmodul-Prozesse/wiki/Speculative-Design-Phase)
