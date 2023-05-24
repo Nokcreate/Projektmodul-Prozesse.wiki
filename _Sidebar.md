@@ -15,7 +15,7 @@
 
 # 🤢 Development Phase
 
-[Einen Prototyp bauen](https://github.com/ID-Start-Winter22/chat-team-1/wiki/Sprint-2)
+[Einen Prototyp bauen]
 
 
 
